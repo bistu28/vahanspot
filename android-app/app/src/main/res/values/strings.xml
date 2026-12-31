@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VahanSpot</string>
+    <string name="notification_channel_name">Live Location Tracking</string>
+    <string name="notification_channel_desc">Persistent notification displayed while continuous background GPS tracking is active</string>
+    
+    <string name="notification_title">VAHANSPOT – LIVE LOCATION ACTIVE</string>
+    <string name="notification_tracking_active">Location tracking is active.</string>
+    <string name="notification_tracking_queued">Location tracking active • %1$d queued offline</string>
+    <string name="notification_action_stop">Stop Tracking</string>
+    <string name="notification_action_open">Open App</string>
+    
+    <string name="permission_title">Location Access Required</string>
+    <string name="permission_desc">VahanSpot provides continuous live GPS tracking for vehicles and users. To share your location in real time even when the screen is locked, in your pocket, or when using other apps, VahanSpot requires background location access.</string>
+    <string name="permission_precise_desc">Please select \"Precise\" location for accurate vehicle tracking coordinates.</string>
+    <string name="permission_background_desc">On the next system screen, please select \"Allow all the time\" so vehicle tracking continues when your screen is off.</string>
+    <string name="permission_grant_btn">Grant Permissions</string>
+    <string name="permission_declined_toast">Background tracking cannot start without location permissions.</string>
+    
+    <string name="battery_opt_title">Unrestricted Battery Recommended</string>
+    <string name="battery_opt_desc">To prevent your device manufacturer from terminating GPS tracking when your phone is locked or in your pocket, allow VahanSpot to run unrestricted in the background.</string>
+    <string name="battery_opt_grant">Allow Unrestricted</string>
+    <string name="battery_opt_later">Later</string>
+    
+    <string name="network_error_title">Connection Lost</string>
+    <string name="network_error_desc">Unable to connect to VahanSpot servers. Please check your internet connection.</string>
+    <string name="btn_retry">Retry</string>
+    <string name="tracking_started_toast">Live GPS tracking active in background</string>
+    <string name="tracking_stopped_toast">Live GPS tracking stopped</string>
+    <string name="gps_diagnostics_title">GPS diagnostics</string>
+    <string name="gps_diagnostics_desc">Native tracking status updates while this screen is open. Diagnostic logs omit account identifiers and credentials.</string>
+    <string name="done">Done</string>
+</resources>

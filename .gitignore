@@ -1,0 +1,81 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.env.bak*
+cookies.txt
+*.keystore
+*.jks
+signing.properties
+key.properties
+
+# Databases & dumps
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+vahanspot-database.sql
+
+# Backups, archives & diagnostic logs
+.copilot-backups/
+*.zip
+*.log
+VahanSpot Android diagnostic log*.txt
+.phpunit.result.cache
+
+# Build outputs & binaries
+build/
+dist/
+frontend/dist/
+*.apk
+*.aab
+*.ipa
+
+# Dependencies
+node_modules/
+vendor/
+
+# Laravel generated & private uploads
+backend/bootstrap/cache/*.php
+backend/storage/app/private/*
+!backend/storage/app/private/.gitignore
+backend/storage/app/public/*
+!backend/storage/app/public/.gitignore
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
+backend/storage/framework/cache/data/*
+!backend/storage/framework/cache/data/.gitignore
+backend/storage/framework/sessions/*
+!backend/storage/framework/sessions/.gitignore
+backend/storage/framework/views/*.php
+
+# Android / Gradle
+.gradle/
+.kotlin/
+local.properties
+captures/
+*.iml
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+flutter-app/build/
+admin-app/build/
+flutter-app/.idea/
+admin-app/.idea/
+flutter-app/ios/Pods/
+admin-app/ios/Pods/
+flutter-app/ios/.symlinks/
+admin-app/ios/.symlinks/
+flutter-app/ios/Flutter/ephemeral/
+admin-app/ios/Flutter/ephemeral/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
